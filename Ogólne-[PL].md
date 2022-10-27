@@ -37,7 +37,7 @@ Wdrożenie oprogramowania do pirackiego kontentu możliwego do ściągnięcia z 
 * Maktub Locker
 * Samas
 
-## Jak działa crypto-ransomware>
+## Jak działa crypto-ransomware?
 
 Jak działa crypto-ransomware?
 
