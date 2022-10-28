@@ -163,3 +163,4 @@ Robaki przykłady:
 ## Proces winc. Windows ?
 ## Signature Attack ?
 ## Behaviour Attack ?
+## Cyber kill chain
