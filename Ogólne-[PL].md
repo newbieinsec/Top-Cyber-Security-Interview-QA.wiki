@@ -67,9 +67,38 @@ Rootkit unika wykrycia, działając podobnie do keyloggerów – stara się zagn
 Przykłady rootkitów: Necurs, Alueron, ZeroAccess czy też TDSS
 
 * Koń trojański 
+
+Może być programem który wydaje się być na pierwszy rzut oka normalnym programem. Przykładem może być przeglądarka PDF gdzie w trakcie używania normalnie możemy przeglądać pliki ale w tle coś nam się instaluje.
+
 * Keylogger 
+
+Programy które zczytują co robimy na klawiaturze. Są często wykorzystywane jako sposób monitorowania pracowników.
+
 * Bomba logiczna 
+
+Rodzaje wirusów które uruchamiają się w związki z określonym zdarzeniem - data 01.01.2000.
 
 ## TLS
 
 TLS to protokół kryptograficzny, który zapewnia kompleksowe bezpieczeństwo danych przesyłanych między aplikacjami przez Internet. Protokół ten przyjęto jako standardowe rozwinięcie protokołu SSL. 
+
+## Phishing
+
+Podszywanie się pod inną osobę/firmę w celu wprowadzenia w błąd odbiorcy.
+Rodzaje: spearphishing, whaling
+Metody:
+1. Socjotechnika - zbieranie informacji, urabianie, podjęcie akcji
+2. OSINT (biały wywiad) - zdobywanie informacji z ogólnodostępnych źródeł
+3. Catfishing - tworzenie fałszywej tożsamości w celu oszukania potencjalnej ofiary
+
+## Password Sniffing
+
+Metoda podsłuchiwania komunikacji w celu uzyskania określonych informacji.
+
+## Cryptojacking
+
+Wykorzystanie mocy obliczeniowej do kopania kryptowalut.
+
+## Brute force attack
+
+Rodzaj ataku mający na celu siłowe przełamanie hasła.
