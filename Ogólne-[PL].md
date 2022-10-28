@@ -106,3 +106,9 @@ Rodzaj ataku mający na celu siłowe przełamanie hasła.
 ## Atak adwersarski
 
 Polega na niewielkiej zmianie danych wejściowych algorytmu Sztucznej Inteligencji, w wyniku któe zachodzą znaczące zmiany uzyskiwanych rezultatów prowadzące do błędów decyzyjnych.
+
+## SQL Injection
+## Cross Site Scripting (XSS)
+## Command Injection
+## Local File Inclusion & Remote File Inclusion
+## Insecure Direct Object Reference (IDOR)
