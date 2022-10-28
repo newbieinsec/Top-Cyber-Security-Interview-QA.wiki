@@ -161,3 +161,5 @@ Robaki przykłady:
 ## IOC
 ## Living on the land binary
 ## Proces winc. Windows ?
+## Signature Attack ?
+## Behaviour Attack ?
