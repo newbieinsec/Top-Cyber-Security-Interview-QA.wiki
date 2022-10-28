@@ -112,3 +112,19 @@ Polega na niewielkiej zmianie danych wejściowych algorytmu Sztucznej Inteligenc
 ## Command Injection
 ## Local File Inclusion & Remote File Inclusion
 ## Insecure Direct Object Reference (IDOR)
+## Model OSI
+
+1. Aplikacji
+2. Prezentacji
+3. Sesji
+4. Transportowa
+5. Sieciowa
+6. Łącza danych
+7. Fizyczna
+
+## Model TCP/IP
+
+1. Aplikacji
+2. Transportowa
+3. Internetowa
+4. Dostępu do sieci
