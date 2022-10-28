@@ -102,3 +102,7 @@ Wykorzystanie mocy obliczeniowej do kopania kryptowalut.
 ## Brute force attack
 
 Rodzaj ataku mający na celu siłowe przełamanie hasła.
+
+## Atak adwersarski
+
+Polega na niewielkiej zmianie danych wejściowych algorytmu Sztucznej Inteligencji, w wyniku któe zachodzą znaczące zmiany uzyskiwanych rezultatów prowadzące do błędów decyzyjnych.
