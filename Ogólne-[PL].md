@@ -49,3 +49,27 @@ Następnie crypto-ransomware podmienia tapetę systemową, uruchamia proces odpo
 Niektóre warianty crypto-ransomware, w tym Cryptowall, po zakończeniu procesu szyfrowania zatrzymuje usługę Volume Shadow Copy Service (VSS), która domyślnie działa we wszystkich nowszych wersjach systemu Windows. VSS to nic innego jak „Ochrona systemu”, która tworzy kopię zapasową Windows i pozwala na przywrócenie danych w przypadku awarii komputera.
 
 Pomimo, że samego Cryptolockera stosunkowo łatwo usunąć (wystarczy zainstalować oprogramowanie antywirusowe), to według ekspertów nie ma sposobu ani na odzyskanie plików, które zostały zaszyfrowane algorytmem RSA-2048, ani na pozyskanie klucza prywatnego, który znajduje się na serwerze przestępcy i jest usuwany po określonym czasie.
+
+## Atak DDoS
+
+Rodzaj cyberataku polegający na wykorzystaniu dużych ilości danych w celu zablokowania kanału komunikacji i spowodowania niedostępności usługi lub serwisu. Atakujący przy pomocy swojego sprzętu/serwera kontroluje zainfekowane różnego rodzaju urządzenia (to nie muszą być komputery, mogą być IoT). Wszystkie te urządzenia zaczynają atakować nasz serwer.
+
+## Wirusy
+
+Program stworzony z intencją szkodzenia. Może powodować kradzież, blokadę, zniszczenie informacji, kradzież mocy obliczeniowej.
+Przykłady:
+* Rootkit 
+
+Definicja rootkita łączy w sobie dwa słowa: “root” oraz “kit”. W systemie UNIX mianem “root” określa się głównego administratora – czyli użytkownika, który posiada pełny, nieograniczony dostęp do systemu. Natomiast “kit” to po prostu zestaw narzędzi. Połączenie tych słów oznacza niezwykle niebezpieczne oprogramowanie, które pozwala hakerowi uzyskać zdalny i trwały dostęp do zainfekowanego komputera oraz instalację na nim różnych narzędzi. Ich celem zwykle jest kradzież danych, a użytkownik najczęściej nie ma pojęcia, że stracił kontrolę nad własnym urządzeniem – dlatego nie można lekceważyć zagrożenia, jakie niosą za sobą rootkity.
+
+Rootkit unika wykrycia, działając podobnie do keyloggerów – stara się zagnieździć jak najgłębiej w systemie i sprytnie ukrywa się przed programami antywirusowymi i innymi zabezpieczeniami. Zwykle zachowuje się jak backdoor, tworząc cyberprzestępcy “niewidzialne drzwi” do systemu ofiary, który może nie tylko instalować w nim dodatkowe komponenty, ale również je usuwać.
+
+Przykłady rootkitów: Necurs, Alueron, ZeroAccess czy też TDSS
+
+* Koń trojański 
+* Keylogger 
+* Bomba logiczna 
+
+## TLS
+
+TLS to protokół kryptograficzny, który zapewnia kompleksowe bezpieczeństwo danych przesyłanych między aplikacjami przez Internet. Protokół ten przyjęto jako standardowe rozwinięcie protokołu SSL. 
