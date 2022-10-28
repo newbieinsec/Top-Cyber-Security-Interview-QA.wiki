@@ -156,3 +156,8 @@ Robaki przykłady:
 * ILOVEYOU
 * Pikachu
 * Mydoom
+
+## Lateral Movement
+## IOC
+## Living on the land binary
+## Proces winc. Windows ?
