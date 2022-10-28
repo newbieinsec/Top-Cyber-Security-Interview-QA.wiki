@@ -128,3 +128,31 @@ Polega na niewielkiej zmianie danych wejściowych algorytmu Sztucznej Inteligenc
 2. Transportowa
 3. Internetowa
 4. Dostępu do sieci
+
+## Wirus a robak
+
+Jednak tylko robak komputerowy jest w stanie dokonywać tego w sposób samoistny. Wirus potrzebuje natomiast w tym celu innego pliku , który pełni funkcję nosiciela – zazwyczaj w formie pliku wykonywalnego (.exe). 
+
+Robak jest w stanie replikować się i rozprzestrzeniać na inne komputery bez świadomości użytkownika, a nawet jakichkolwiek działań podjętych z jego strony.
+
+Robaki komputerowe oprócz wykorzystywania zasobów sieci i komputerów powodują wiele innych szkód, takich jak m.in.:
+
+rozsyłanie spamu– np. poprzez wysyłanie wiadomości mailowych z adresu użytkownika,
+uszkadzanie i usuwanie plików z komputera, a nawet przeprowadzanie pełnego formatu dysku twardego,
+przechwytywanie poufnych danych, takich jak loginy, hasła czy numery kart kredytowych,
+szyfrowanie plików poprzez wykorzystanie programu [ransomware](https://www.netia.pl/pl/blog/ransomware-co-to-jest) – użytkownik traci wtedy dostęp do systemu, a haker w celu jego odblokowania próbuje wymusić okup,
+rozsyłanie [koni trojańskich ](https://www.netia.pl/pl/blog/co-to-jest-trojan-jak-dziala-ten-wirus)oraz oprogramowania szpiegującego typu [spyware](https://www.netia.pl/pl/blog/spyware-co-to-jest).
+
+Z określeniem “wirus komputerowy” spotykasz się prawdopodobnie dość często. Robaki są mniej znane, ale równie groźne. Może się zdarzyć, że w różnorakiej literaturze spotkasz się z określeniami “robak” i “wirus” używanymi zamiennie. To jednak dość duże uogólnienie. Robaki i wirusy różni kilka zasadniczych cech.
+
+Główna cecha różniąca wirusy i robaki to zdolność samoreplikacji. Wirusy nie są samodzielnymi programami, ale fragmentami kodu, które doczepiają się do innych aplikacji. Kiedy uruchomisz zainfekowaną aplikację, uaktywnia się wirus, który może np. spowolnić pracę systemu lub kasować z niego dane. Robaki są samowystarczalne – po instalacji żyją własnym życiem. Potrafią bez Twojej ingerencji replikować się i przemieszczać w Twoim komputerze.
+
+Mówiąc prościej, wirus potrzebuje nosiciela – zwykle pliku lub skryptu, do którego doczepia swój kod. Robak rozprzestrzenia się bez plików – do działania wystarczą mu luki w systemie operacyjnym. Dlatego właśnie tak ważne jest posiadania najnowszego, aktualnego oprogramowania, które jest pozbawione ewentualnych luk.
+
+Viruses, worms, worm viruses? Możesz spotkać się z różnymi kombinacjami nazw. Aby się nie pogubić, pamiętaj – jeśli szkodnik potrafi się samodzielnie replikować i rozprzestrzeniać, to robak.
+
+Robaki przykłady:
+
+* ILOVEYOU
+* Pikachu
+* Mydoom
