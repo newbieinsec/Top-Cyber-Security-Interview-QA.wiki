@@ -93,22 +93,51 @@ Metody:
 
 ## Password Sniffing
 
-Metoda podsłuchiwania komunikacji w celu uzyskania określonych informacji.
+Metoda podsłuchiwania komunikacji w celu uzyskania określonych informacji, na przykład loginu i hasła. Często używana w publicznych sieciach WiFi gdzie łatwo o nieszyfrowany ruch.
 
 ## Cryptojacking
 
-Wykorzystanie mocy obliczeniowej do kopania kryptowalut.
+Wykorzystanie mocy obliczeniowej urządzenia ofiary do kopania kryptowalut. Kradzież zasobów obliczeniowych spowalnia inne procesy, zwiększa rachunki za energię elektryczną i skraca żywotność urządzenia. W zależności od tego, jak subtelny jest atak, można zauważyć pewne znaki ostrzegawcze. Jeśli komputer PC lub Mac zwalnia lub używa wentylatora chłodzącego częściej niż zwykle, możesz mieć powody, aby podejrzewać cryptojacking.
 
 ## Brute force attack
 
-Rodzaj ataku mający na celu siłowe przełamanie hasła.
+Rodzaj ataku mający na celu siłowe przełamanie hasła. Możemy wyróżnić kilka rodzajów brute force attack:
+
+* Simple Brute Force Attacks - hacker próbuje zgadnąć login i hasło wykorzystując logikę
+* Dictionary Attacks - hacker wybiera konkretne konto/login i próbuje kombinacji różnych znaków
+* Hybrid Brute Force Attacks - atak hybrydowy zwykle łączy ataki słownikowe i brute force
+* Reverse Brute Force Attacks - jak sama nazwa wskazuje atak rozpoczynamy od znanego nam hasła, które często wypłynęło ze znanych źródeł lub DarkWeb
+* Credential Stuffing - jeżeli hacker posiada login i hasło do jednego portalu i próbuje użyć tych danych do innych miejsc
 
 ## Atak adwersarski
 
 Polega na niewielkiej zmianie danych wejściowych algorytmu Sztucznej Inteligencji, w wyniku któe zachodzą znaczące zmiany uzyskiwanych rezultatów prowadzące do błędów decyzyjnych.
 
 ## SQL Injection
+
+Atakujący wstrzykuje do aplikacji (nieautoryzowany) fragment zapytania SQL. Wstrzyknięcie zazwyczaj możliwe jest z jednego powodu – braku odpowiedniego sprawdzenia (walidacji) parametru przekazanego przez użytkownika.
+
 ## Cross Site Scripting (XSS)
+
+Na czym polega istota podatności XSS? Po pierwsze jest to przede wszystkim atak na klienta korzystającego z podatnej webaplikacji (w przeciwieństwie np. do SQL injection, którego głównym celem jest część serwerowa). Po drugie, atak polega na wstrzyknięciu do przeglądarki ofiary fragmentu javascript bądź innego języka skryptowego (np. VBScript), który może być uruchomiony w przeglądarce.
+
+W efekcie, atakujący ma możliwość wykonania dowolnego kodu skryptowego w przeglądarce (nie mylić z uruchomieniem dowolnego kodu w systemie operacyjnym ofiary). W dalszej części tekstu dla uproszczenia będę wspominał tylko o javascript, świadomie pomijając inne możliwości – jak choćby wspomniany vbscript).
+
+Skutki tego typu ataku:
+
+* wykradanie cookies (w tym cookies sesyjnych) – tj. de facto przejęcie (zalogowanej) sesji ofiary,
+* dynamiczna podmiany zawartości strony www (np. słynne „this site have beed hacked”),
+* uruchomienie keyloggera w przeglądarce,
+* hostowanie malware-u z wykorzystaniem zaatakowanej aplikacji (np. poprzez użycie tagu iframe).
+
+Błędy XSS dzielimy na trzy kategorie:
+
+Persistent (inna spotykana nazwa: stored) XSS – najbardziej złowroga odmiana, polegająca na umieszczeniu kodu javascript po stronie serwerowej (stąd nazwa – stored). Przykładowo,  atakujący umieszcza javascript w komentarzu pod postem na blogu (np. komentując ten post ;) a komentarz automatycznie jest wysyłany do moderacji.
+
+Reflected XSS – w tym przypadku kod javascript zaszyty jest w linku, który atakujący przesyła do ofiary. Ofiara po kliknięciu na linka łączy się z aplikacją, przekazując jej nieświadomie fragment HTML zawierający kod wykonujący javascript.  Aplikacja zwraca ofierze (stąd nazwa: reflected) wynik (tj. HTML) zawierający wcześniej podany javascript, powodując wykonanie kodu w przeglądarce.
+
+DOM Based XSS – TBD
+
 ## Command Injection
 ## Local File Inclusion & Remote File Inclusion
 ## Insecure Direct Object Reference (IDOR)
