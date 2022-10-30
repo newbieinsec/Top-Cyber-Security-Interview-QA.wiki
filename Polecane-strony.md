@@ -1,0 +1,10 @@
+* https://pentester.land/ 
+* https://www.reddit.com/r/netsec/ 
+* https://www.cisecurity.org/cis-benchmarks/ 
+* https://owasp.org/www-project-top-ten/ 
+* https://www.hackerone.com/ 
+* https://portswigger.net/ 
+* https://sekurak.pl/ 
+* https://securitybeztabu.pl/ 
+* https://kapitanhack.pl/ 
+* https://zaufanatrzeciastrona.pl/
