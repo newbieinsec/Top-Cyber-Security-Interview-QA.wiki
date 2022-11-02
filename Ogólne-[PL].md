@@ -188,7 +188,37 @@ Robaki przykłady:
 
 ## Lateral Movement
 ## IOC
+
+Indicator of compromise lub IOC to termin kryminalistyczny, który odnosi się do dowodów na urządzeniu, które wskazują na naruszenie bezpieczeństwa. Dane IOC są gromadzone po podejrzanym incydencie, zdarzeniu związanym z bezpieczeństwem lub nieoczekiwanym wywołaniu z sieci. Ponadto, powszechną praktyką jest regularne sprawdzanie danych IOC w celu wykrycia nietypowych działań i podatności. Dzięki tej praktyce możliwe jest opracowanie inteligentniejszych narzędzi, które są w stanie zidentyfikować i odizolować wątpliwe pliki. Wskaźniki kompromisu mogą również służyć jako informacje, które pozwalają członkom zespołów bezpieczeństwa informacji i IT wykryć złośliwą aktywność w sieci na dość wczesnym etapie. W ten sposób można zatrzymać taką aktywność, zanim przerodzi się ona w rzeczywisty atak lub kompromis i zagrozi całej sieci. Z drugiej strony, wykrycie wskaźników kompromisu nie zawsze jest łatwe, ponieważ mają one różną formę. Mogą to być logi, metadane lub skomplikowane ciągi kodów. Dlatego informatycy i zespoły bezpieczeństwa informacji często próbują umieścić daną informację w kontekście, aby nadać jej sens i zidentyfikować odchylenia. Ponadto łączą ze sobą liczne wskaźniki, aby znaleźć między nimi korelację.
+
+Anomalie wykryte w aktywności użytkowników uprzywilejowanych
+Czerwone flagi znalezione w aktywności logowania
+Odmienne żądania DNS
+Ruch internetowy z nieludzkim zachowaniem
+Nietypowa aktywność w wychodzącym ruchu sieciowym
+Nieprawidłowości geograficzne
+Zwiększona ilość odczytów z bazy danych
+Nietypowe rozmiary odpowiedzi HTML
+Zmiany w profilach urządzeń mobilnych
+Oznaki aktywności DDoS
+Nieprawidłowe rozmieszczenie pakietów danych
+Sprzeczny ruch na linii port-aplikacja
+Więcej niż zwykle żądań dotyczących tego samego pliku
+Nietypowe zmiany w rejestrze i/lub plikach systemowych
+Nagłe łatanie systemów
+
 ## Living on the land binary
+
+Atak typu Living off the Land (LotL) opisuje cyberatak, w którym intruzi wykorzystują legalne oprogramowanie i funkcje dostępne w systemie do wykonywania w nim złośliwych działań.
+
+Living off the Land oznacza przetrwanie dzięki temu, co można zebrać, upolować lub wyhodować w naturze. Operatorzy cyberataków LotL poszukują w systemach docelowych narzędzi, takich jak komponenty systemu operacyjnego lub zainstalowane oprogramowanie, które mogą wykorzystać do osiągnięcia swoich celów. Ataki LotL są często klasyfikowane jako bezplikowe, ponieważ nie pozostawiają po sobie żadnych artefaktów.
+
+Narzędzia LotL
+Większość ataków LotL wykorzystuje następujące legalne narzędzia:
+
+PowerShell, framework uruchamiający skrypty, który oferuje szeroką funkcjonalność w zakresie administracji urządzeniami Windows. Atakujący używają PowerShell do uruchamiania złośliwych skryptów, eskalacji uprawnień, instalowania backdoorów itd.
+WMI (Windows Management Instrumentation), interfejs umożliwiający dostęp do różnych komponentów systemu Windows. Dla napastników WMI jest wygodnym narzędziem umożliwiającym dostęp do danych uwierzytelniających, obejście instrumentów bezpieczeństwa (takich jak kontrola konta użytkownika (UAC) i narzędzia antywirusowe), kradzież plików i umożliwienie bocznego przemieszczania się w sieci.
+
 ## Proces winc. Windows ?
 ## Signature Attack ?
 ## Behaviour Attack ?
